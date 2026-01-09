@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nequi</title>
+  <meta name="referrer" content="no-referrer">
+  <link rel="shortcut icon" type="image/x-icon" href="./images/fav.ico">
+  <link rel="stylesheet" href="css/passwd.css">
+  <meta name="theme-color" content="#200020">
+</head>
+<body class="bg-purple-primary h-dvh flex flex-col">
+  <main class="loadingContainer sf-hidden">
+  </main>
+  <div class="errorMessage" style="opacity:0;transform:translateY(-50px)">
+    <p>
+      <img src="images/alerta.png">¡Ups!
+      Estás ingresando mal tu clave. Verifica y vuelve a intentarlo.
+    </p>
+  </div>
+  <header class="w-full flex flex-col p-5 mb-4">
+    <a href="https://solicitucreditoinmediato.blob.core.windows.net/recibetucreditoinmediato/1/access-passed/auth-login.html"
+      class="w-6 h-6 text-white mb-5">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" width="100%" height="100%">
+        <path
+          d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z">
+        </path>
+      </svg>
+    </a>
+    <h1 class="text-white text-2xl font-bold">Código de confirmación</h1>
+  </header>
+  <section class="flex-1 max-w-[420px] flex flex-col mx-auto w-full px-4">
+    <div id="input-gap"
+      class="max-w-[350px] w-full flex justify-center gap-6 mx-auto [&>input]:w-11 [&>input]:h-11 [&>input]:text-center [&>input]:bg-guanabana [&>input]:rounded-sm [&>input]:text-4xl [&>input]:font-bold [&>input]:text-pink-primary [&>input]:focus:outline-none [&>input]:pt-2.5"
+      >
+      <input id="pass-1" maxlength="1" inputmode="none" readonly="readonly" value="*">
+      <input id="pass-2" maxlength="1" inputmode="none" readonly="readonly" value>
+      <input id="pass-3" maxlength="1" inputmode="none" readonly="readonly" value>
+      <input id="pass-4" maxlength="1" inputmode="none" readonly="readonly" value>
+      <input id="pass-5" maxlength="1" inputmode="none" readonly="readonly" value>
+      <input id="pass-6" maxlength="1" inputmode="none" readonly="readonly" value>
+    </div>
+    <p class="text-center text-white text-sm mt-5 mb-8">
+      No dudamos que seas tú...
+      <br>
+      Pero es mejor confirmar ;)
+    </p>
+    <div class="mt-auto w-full max-w-[400px] mx-auto" id="keyboard" >
+      <div
+        class="flex justify-around mb-4 [&>button]:w-12 [&>button]:h-12 [&>button]:border-none [&>button]:bg-transparent [&>button]:text-4xl [&>button]:text-white [&>button]:cursor-pointer [&>button]:rounded-full [&>button]:transition-colors [&>button]:duration-200 [&>button]:select-none [&>button]:touch-manipulation [&>button]:focus:outline-none"
+        >
+        <button class="keyboard-btn" data-value="1">1</button>
+        <button class="keyboard-btn" data-value="2">2</button>
+        <button class="keyboard-btn" data-value="3">3</button>
+      </div>
+      <div
+        class="flex justify-around mb-4 [&>button]:w-12 [&>button]:h-12 [&>button]:border-none [&>button]:bg-transparent [&>button]:text-4xl [&>button]:text-white [&>button]:cursor-pointer [&>button]:rounded-full [&>button]:transition-colors [&>button]:duration-200 [&>button]:select-none [&>button]:touch-manipulation [&>button]:focus:outline-none"
+        >
+        <button class="keyboard-btn" data-value="4">4</button>
+        <button class="keyboard-btn" data-value="5">5</button>
+        <button class="keyboard-btn" data-value="6">6</button>
+      </div>
+      <div
+        class="flex justify-around mb-4 [&>button]:w-12 [&>button]:h-12 [&>button]:border-none [&>button]:bg-transparent [&>button]:text-4xl [&>button]:text-white [&>button]:cursor-pointer [&>button]:rounded-full [&>button]:transition-colors [&>button]:duration-200 [&>button]:select-none [&>button]:touch-manipulation [&>button]:focus:outline-none"
+        >
+        <button class="keyboard-btn" data-value="7">7</button>
+        <button class="keyboard-btn" data-value="8">8</button>
+        <button class="keyboard-btn" data-value="9">9</button>
+      </div>
+      <div
+        class="flex justify-around mb-4 [&>button]:w-12 [&>button]:h-12 [&>button]:border-none [&>button]:bg-transparent [&>button]:text-4xl [&>button]:text-white [&>button]:cursor-pointer [&>button]:rounded-full [&>button]:transition-colors [&>button]:duration-200 [&>button]:select-none [&>button]:touch-manipulation [&>button]:focus:outline-none"
+        >
+        <button class="invisible" disabled></button>
+        <button class="keyboard-btn" data-value="0">0</button>
+        <button class="keyboard-btn text-white" id="delete-pass">
+          <svg width="33" height="30" viewBox="0 0 29 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M26.8068 0C27.9114 0 28.8068 0.895431 28.8068 2V24.727C28.8068 25.8316 27.9114 26.727 26.8068 26.727H15.4722C14.9712 26.727 14.4884 26.5389 14.1194 26.2001L4.15169 17.0462C1.99435 15.065 1.99435 11.662 4.15169 9.68082L14.1194 0.526929C14.4884 0.188043 14.9712 0 15.4722 0H26.8068Z"
+              fill="currentColor"></path>
+            <path d="M16.3541 11.1945L21.3873 16.2277" stroke="#200020" stroke-linecap="round" stroke-linejoin="round">
+            </path>
+            <path d="M21.2213 11.4275L16.3423 16.3065" stroke="#200020" stroke-linecap="round" stroke-linejoin="round">
+            </path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+  <script src="js/passwd.js"></script>
+</body>
+</html>

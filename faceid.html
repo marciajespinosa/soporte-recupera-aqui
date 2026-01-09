@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Tu foto - Nequi</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#200020">
+  <link rel="shortcut icon" type="image/x-icon" href="./images/fav.ico">
+  <link rel="stylesheet" href="./css/face-id.css">
+</head>
+<body>
+  <!-- Video de fondo -->
+  <div class="camera-wrapper">
+    <video id="videoElement" autoplay playsinline muted></video>
+  </div>
+  
+  <!-- Máscara oval que cubre toda la pantalla -->
+  <div class="oval-mask"></div>
+  
+  <!-- Contenedor con el banner -->
+  <div class="faceid-container" id="faceidContainer">
+    <div class="base-instruction">
+      <div class="instruction-banner" id="instructionBanner">
+        Mira de frente<br>a la cámara por favor
+      </div>
+    </div>
+  </div>
+
+  <div class="processing-overlay" id="processingOverlay">
+    <div class="spinner"></div>
+    <div class="processing-text">Procesando...</div>
+  </div>
+
+  <div class="error-message" id="errorMessage">
+    <h3>Error de cámara</h3>
+    <p>No se pudo acceder a la cámara. Por favor, permite el acceso y vuelve a intentarlo.</p>
+    <button onclick="location.reload()">Reintentar</button>
+  </div>
+  <script src="./js/faceid.js"></script>
+</body>
+</html>
